@@ -1,0 +1,107 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #2563eb;
+    --color-on-primary: #ffffff;
+    --color-primary-container: #eff6ff;
+    --color-on-primary-container: #1d4ed8;
+    --color-secondary: #0f172a;
+    --color-secondary-container: #1e293b;
+    --color-surface: #ffffff;
+    --color-background: #f8fafc;
+    --color-on-background: #0f172a;
+    --color-on-surface: #0f172a;
+    --color-on-surface-variant: #475569;
+    --color-outline: #94a3b8;
+    --color-outline-variant: #e2e8f0;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-on-background);
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  }
+}
+
+.bg-secondary {
+  background-color: #0f172a !important;
+}
+.bg-secondary:hover {
+  background-color: #1e293b !important;
+}
+
+.font-headline {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-label {
+  font-family: 'Manrope', sans-serif;
+}
+
+.font-body {
+  font-family: 'Inter', sans-serif;
+}
+
+.ai-glow {
+  box-shadow: 0 0 15px rgba(37, 99, 235, 0.25);
+  animation: pulse-glow 3s infinite alternate;
+}
+
+.glass-panel {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.05), 0 1px 2px -1px rgba(0, 0, 0, 0.03);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.glass-panel.interactive:hover {
+  border-color: #cbd5e1;
+  box-shadow: 0 10px 20px -5px rgba(15, 23, 42, 0.08);
+}
+
+.ai-pulse {
+  animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: .4; }
+}
+
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 10px rgba(37, 99, 235, 0.15); }
+  100% { box-shadow: 0 0 25px rgba(37, 99, 235, 0.35); }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 16px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.particle {
+  position: absolute;
+  background: rgba(37, 99, 235, 0.4);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: float-up 3s linear infinite;
+}
+
+@keyframes float-up {
+  0% { transform: translateY(0) scale(1); opacity: 0.8; }
+  100% { transform: translateY(-80px) scale(0); opacity: 0; }
+}

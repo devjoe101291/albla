@@ -1,0 +1,6 @@
+{
+  "name": "ALBLA - AI Learning Platform",
+  "description": "AI-powered learning platform and business coach for Residential Care Facilities for the Elderly (RCFE) licensing and assisted living business growth.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
